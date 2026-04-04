@@ -1,4 +1,4 @@
-# JAVA--responsive-web-project
+responsive-web-project
 
 This project showcases a responsive website layout that adapts seamlessly across different screen sizes using CSS media queries. It also includes basic JavaScript functionality for interactive navigation.
 
